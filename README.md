@@ -1,3 +1,5 @@
+# Election Process Education Assistant
+
 An interactive assistant to help users understand the election process, timelines, and steps in an easy-to-follow way.
 
 ## 🌟 Features
@@ -22,24 +24,22 @@ Make sure you have the following installed:
    ```bash
    git clone [https://github.com/chkanubhav09/election-process-education.git](https://github.com/chkanubhav09/election-process-education.git)
    cd election-process-education
-Install dependencies:
+   Install dependencies:
 It is recommended to use a virtual environment.
 
 Bash
 pip install -r requirements.txt
+
 Run the application:
 
 Bash
 python app.py
 The app should now be running locally (usually at http://localhost:5000 or http://127.0.0.1:5000).
-
 Docker Deployment
 To build and run the application using Docker:
 
 Build the Docker image:
-
-Bash
-docker build -t election-assistant .
+docker build -t election-assistant 
 Run the container:
 
 Bash
